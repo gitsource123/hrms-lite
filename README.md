@@ -35,8 +35,6 @@ Live Application
 Frontend URL: https://hrmslite1.vercel.app/
 
 GitHub Repository: https://github.com/gitsource123/hrms-lite
-
-Running the Project Locally
 # Backend
 cd backend
 pip install -r requirements.txt
@@ -56,3 +54,4 @@ Payroll, leave management, and advanced HR features are out of scope
 Designed to demonstrate core HR operations with a production-ready structure
 
 Author: Sonali Jaiswal
+
